@@ -1,7 +1,6 @@
 import api from "../../../../api/api";
 
-// Backend mounts the router at /api/admin-profile (see adminProfile.route.js).
-// If your axios instance baseURL already ends with "/admin-profile", use "".
+
 const BASE = "/admin-profile";
 
 const post = async (path, body, config) => {

@@ -58,6 +58,10 @@ export const AdminRolesPage = lazy(
   () => import("../features/admin/roles/pages/AdminRolesPage"),
 );
 
+export const AdminAuthorityPage = lazy(
+  () => import("../features/admin/authority/pages/AdminAuthorityPage"),
+);
+
 // loading component
 export const RouteLoading = () => {
   return (
@@ -108,7 +112,8 @@ const adminRoutes = [
   { path: "/admin/category", element: <AdminCategoriesPage /> },
   { path: "/admin/orderManagement", element: <AdminOrdersPage /> },
   { path: "/admin/invoice", element: <AdminInvoicePage /> },
-  { path: "/admin/roles", element: <AdminRolesPage /> }
+  { path: "/admin/roles", element: <AdminRolesPage /> },
+  { path: "/admin/authority", element: <AdminAuthorityPage /> }
 ];
 
 // main app routes
